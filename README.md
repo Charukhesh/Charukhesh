@@ -8,7 +8,7 @@
 <br>
 
 <div align="center">
-  <a href="https://charukhesh.github.io/Charukhesh_Portfolio/">
+  <a href="https://charukhesh.github.io">
     <img src="https://img.shields.io/badge/View_My_Interactive_Portfolio-5FB8B0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Portfolio" />
   </a>
 </div>
