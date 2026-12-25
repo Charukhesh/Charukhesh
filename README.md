@@ -1,45 +1,19 @@
-<h1 align="center">Hi there 👋, I'm Charukhesh B R</h1>
-<h3 align="center">AI / ML Research Engineer | Dual Degree (B.Tech + M.Tech) @ IIT Madras</h3>
+# Hi, I'm Charukhesh
 
-<p align="center">
-  Building intelligent systems at the intersection of robotics, machine learning, and engineering, from latent-space planners for manipulation to stochastic control for physical assets operating under uncertainty.
+I work on how robots decide what to do next. That takes me into world models, planning and control, mostly with robot arms and drones.
+
+I'm doing a dual degree at IIT Madras, with a bachelor's in aerospace engineering and a master's in AI and data science. Along the way I co-founded SUAS IITM, the institute's first international aerial robotics team, and led its autonomy work.
+
+What excites me most right now is learned world models: a robot that can picture what happens next before it moves. I really admire Yann LeCun's work here, and I want to see how far these models can go.
+
+If you'd like to talk about any of this or work on it together, please get in touch.
+
+<p>
+<a href="https://charukhesh.github.io"><img src="icons/website.svg" width="18" height="18" alt="" align="center"> Website</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://scholar.google.com/citations?user=eKHKuxoAAAAJ&amp;hl=en"><img src="icons/scholar.svg" width="18" height="18" alt="" align="center"> Google Scholar</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/charu2005/"><img src="icons/linkedin.svg" width="18" height="18" alt="" align="center"> LinkedIn</a>
+&nbsp;&nbsp;&nbsp;
+<a href="mailto:ae22b028@smail.iitm.ac.in"><img src="icons/gmail.png" width="18" alt="" align="center"> Email</a>
 </p>
-
-<br>
-
-<div align="center">
-  <a href="https://charukhesh.github.io">
-    <img src="https://img.shields.io/badge/View_My_Interactive_Portfolio-5FB8B0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Portfolio" />
-  </a>
-</div>
-
-<br>
-
-### ⚙️ Technical Arsenal & Core Domains
-
-**Languages & Frameworks:** 
-- Python, C++, MATLAB, Bash
-- PyTorch, ROS 1 / ROS 2, OpenCV, NumPy, FastAPI
-- **MLOps & Infra:** Docker, MLflow, Apache Airflow, DVC
-
-**Engineering Disciplines:**
-- **Robotics & Autonomy:** Robot Learning, Motion Planning, Autonomous UAV Systems.
-- **Machine Learning:** Generative Models, LLM Planning over Scene Graphs, Computer Vision.
-- **Control & Estimation:** Stochastic Control, Nonlinear MPC, Adaptive Kalman Filtering, System Identification.
-- **Quantitative Systems:** Probabilistic Modeling, Portfolio Optimization, Stochastic Simulation, Algorithmic Market Making.
-
----
-
-### 📫 Connect with me
-
-<div align="left">
-  <a href="mailto:ae22b028@smail.iitm.ac.in">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/charu2005/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.researchgate.net/profile/Charukhesh-B-R" target="_blank">
-    <img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=ResearchGate&logoColor=white" alt="ResearchGate" />
-  </a>
-</div>
