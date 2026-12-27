@@ -2,7 +2,7 @@
 
 I work on how robots decide what to do next. That takes me into world models, planning and control, mostly with robot arms and drones.
 
-I'm doing a dual degree at IIT Madras, with a bachelor's in aerospace engineering and a master's in AI and data science. Along the way I co-founded SUAS IITM, the institute's first international aerial robotics team, and led its autonomy work.
+I'm doing a dual degree at IIT Madras, with a bachelor's in aerospace engineering and a master's in AI and data science. Along the way I co-founded SUAS IITM, the institute's first international aerial robotics team, and led its computer vision subsystem.
 
 What excites me most right now is learned world models: a robot that can picture what happens next before it moves. I really admire Yann LeCun's work here, and I want to see how far these models can go.
 
